@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#160d08">
+<title>SLIMANE FOOD — Snack & Fast Food</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#160d08;--panel:#21140d;--gold:#d7b16c;--gold2:#f0d9a5;--cream:#f2e7d2;--muted:#b9a78b;--line:rgba(215,177,108,.28);--shadow:0 24px 70px rgba(0,0,0,.38)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:"Cormorant Garamond",Georgia,serif;font-size:18px;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% 0%,#392315 0%,#1c1009 45%,#100905 100%)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(22,13,8,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.top-inner{max-width:1160px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand-mini{display:flex;align-items:center;gap:10px;letter-spacing:.19em;font-family:Georgia,serif;font-size:13px;color:var(--gold2);white-space:nowrap}
+.mini-mark{width:34px;height:34px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:17px}
+.nav{display:flex;gap:7px;overflow:auto;scrollbar-width:none;max-width:75%}
+.nav::-webkit-scrollbar{display:none}
+.nav a{font-size:15px;white-space:nowrap;color:var(--muted);padding:7px 12px;border:1px solid transparent;border-radius:30px;transition:.25s}
+.nav a:hover,.nav a.active{color:var(--gold2);border-color:var(--line);background:rgba(215,177,108,.08)}
+.hero{min-height:600px;display:grid;place-items:center;text-align:center;padding:80px 20px 90px;position:relative;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:34px max(18px,calc((100% - 1120px)/2));border:1px solid rgba(215,177,108,.22);pointer-events:none;z-index:-1}
+.hero:after{content:"";position:absolute;inset:48px max(32px,calc((100% - 1092px)/2));border:1px solid rgba(215,177,108,.1);pointer-events:none;z-index:-1}
+.corner{position:absolute;width:75px;height:75px;border-color:var(--gold);opacity:.72}
+.c1{top:45px;left:max(28px,calc((100% - 1080px)/2));border-top:1px solid;border-left:1px solid;border-radius:22px 0 0}
+.c2{top:45px;right:max(28px,calc((100% - 1080px)/2));border-top:1px solid;border-right:1px solid;border-radius:0 22px 0 0}
+.c3{bottom:48px;left:max(28px,calc((100% - 1080px)/2));border-bottom:1px solid;border-left:1px solid;border-radius:0 0 0 22px}
+.c4{bottom:48px;right:max(28px,calc((100% - 1080px)/2));border-bottom:1px solid;border-right:1px solid;border-radius:0 0 22px}
+.hero-content{animation:rise 1s both}
+.eyebrow{color:var(--gold2);font-size:12px;letter-spacing:.42em;text-transform:uppercase}
+.logo{width:174px;height:174px;border:2px solid var(--gold);outline:1px solid rgba(215,177,108,.42);outline-offset:7px;border-radius:50%;margin:28px auto 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--gold);box-shadow:0 0 55px rgba(215,177,108,.08),inset 0 0 35px rgba(215,177,108,.06)}
+.burger{font-size:44px;line-height:1}
+.logo-name{font-family:Georgia,serif;font-weight:bold;letter-spacing:.13em;font-size:20px;margin-top:8px}
+.logo-food{font-size:10px;letter-spacing:.5em;margin-left:.5em;border-top:1px solid var(--gold);padding:5px 15px 0;margin-top:4px}
+h1{font-size:clamp(58px,9vw,100px);font-weight:400;line-height:.95;margin:0;color:var(--gold);font-family:"Great Vibes",cursive;text-shadow:0 4px 25px rgba(0,0,0,.5)}
+.tagline{font-family:"Great Vibes",cursive;font-size:30px;color:var(--cream);margin:13px 0 0}
+.ornament{display:flex;align-items:center;justify-content:center;gap:13px;color:var(--gold);margin:22px auto}
+.ornament:before,.ornament:after{content:"";height:1px;width:75px;background:linear-gradient(90deg,transparent,var(--gold))}
+.ornament:after{transform:rotate(180deg)}
+.diamond{width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+.intro{max-width:650px;margin:0 auto;color:var(--muted);font-size:17px;letter-spacing:.04em}
+.scroll-cue{display:inline-block;margin-top:34px;color:var(--gold2);font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+.scroll-cue span{display:block;font-size:22px;margin-top:8px;animation:bob 1.8s infinite}
+.menu-wrap{max-width:1120px;margin:0 auto;padding:28px 24px 100px}
+.section-heading{text-align:center;margin:15px 0 42px}
+.section-heading .small{font-size:11px;letter-spacing:.35em;color:var(--gold);text-transform:uppercase}
+.section-heading h2{font-family:"Great Vibes",cursive;font-size:55px;font-weight:400;color:var(--gold);margin:4px 0 0}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.menu-card{position:relative;background:linear-gradient(145deg,rgba(54,34,20,.88),rgba(28,17,10,.96));border:1px solid var(--line);padding:27px 30px 25px;box-shadow:var(--shadow);overflow:hidden;opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s,border-color .3s}
+.menu-card.visible{opacity:1;transform:translateY(0)}
+.menu-card:hover{border-color:rgba(240,217,165,.65)}
+.menu-card:before{content:"";position:absolute;inset:8px;border:1px solid rgba(215,177,108,.09);pointer-events:none}
+.card-top{display:flex;align-items:center;gap:13px;margin-bottom:19px;position:relative}
+.card-icon{width:39px;height:39px;flex:0 0 39px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:19px}
+.card-title{font-family:"Great Vibes",cursive;font-size:36px;color:var(--gold2);font-weight:400;line-height:1.1}
+.card-rule{height:1px;flex:1;background:linear-gradient(90deg,var(--line),transparent)}
+.items{list-style:none;padding:0;margin:0;position:relative}
+.items li{display:flex;align-items:baseline;gap:10px;padding:6px 0;color:var(--cream);font-size:19px}
+.items li:after{content:"";order:2;flex:1;border-bottom:1px dotted rgba(215,177,108,.35);transform:translateY(-4px);min-width:24px;margin:0 7px}
+.price{order:3;color:var(--gold2);font-weight:600;white-space:nowrap;font-size:18px}
+.name{order:1}
+.featured{grid-column:1/-1;background:linear-gradient(115deg,rgba(73,47,25,.9),rgba(31,19,11,.96))}
+.featured .card-title{font-size:39px}
+.reviews{max-width:900px;margin:0 auto 64px;padding:0 18px;text-align:center}.reviews-panel{background:linear-gradient(145deg,rgba(54,34,20,.9),rgba(28,17,10,.98));border:1px solid var(--line);padding:34px 24px;box-shadow:var(--shadow);position:relative}.reviews-panel:before{content:"";position:absolute;inset:8px;border:1px solid rgba(215,177,108,.09);pointer-events:none}.reviews h2{font:400 43px "Great Vibes",cursive;color:var(--gold2);margin:7px 0}.reviews p{color:var(--muted);margin:8px auto 22px;max-width:560px}.review-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}.review-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 22px;border:1px solid var(--gold);color:var(--gold2);border-radius:30px;transition:.25s;background:rgba(215,177,108,.07);font-size:17px}.review-btn.primary{background:var(--gold);color:#1b110a}.review-btn:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(0,0,0,.25)}.footer{border-top:1px solid var(--line);text-align:center;padding:60px 20px 75px;position:relative}
+.footer-logo{width:94px;height:94px;margin:0 auto 22px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:36px}
+.footer .script{font-family:"Great Vibes",cursive;color:var(--gold);font-size:38px}
+.footer .sub{font-size:11px;letter-spacing:.28em;color:var(--muted);margin-top:12px}
+.backtop{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:#24160d;color:var(--gold2);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:15}
+.backtop.show{opacity:1;pointer-events:auto}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@media(max-width:720px){.reviews-panel{padding:28px 17px}.reviews h2{font-size:38px}.review-actions{flex-direction:column;align-items:stretch}.review-btn{width:100%}.top-inner{padding:10px 14px;display:block}.brand-mini{justify-content:center;margin-bottom:8px}.nav{max-width:100%;padding-bottom:2px}.nav a{font-size:14px;padding:6px 10px}.hero{min-height:540px;padding:65px 18px 75px}.hero:before{inset:20px 12px}.hero:after{inset:31px 23px}.corner{width:40px;height:40px}.c1{top:28px;left:20px}.c2{top:28px;right:20px}.c3{bottom:30px;left:20px}.c4{bottom:30px;right:20px}.logo{width:145px;height:145px}.burger{font-size:36px}.logo-name{font-size:17px}.menu-wrap{padding:18px 14px 70px}.menu-grid{grid-template-columns:1fr;gap:15px}.menu-card{padding:23px 22px}.section-heading{margin-bottom:28px}.section-heading h2{font-size:48px}.items li{font-size:18px}.price{font-size:17px}.featured{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.menu-card{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="top-inner">
+    <div class="brand-mini"><span class="mini-mark">✦</span><span>SLIMANE FOOD</span></div>
+    <nav class="nav" aria-label="Menu categories" id="nav"></nav>
+  </div>
+</header>
+<header class="hero" id="top">
+  <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
+  <div class="hero-content">
+    <div class="eyebrow">Snack &amp; Fast Food</div>
+    <div class="logo"><div class="burger">☰</div><div class="logo-name">SLIMANE</div><div class="logo-food">F O O D</div></div>
+    <h1>Menu</h1>
+    <div class="ornament"><span class="diamond"></span></div>
+    <p class="tagline">Bon appétit !</p>
+    <p class="intro">Découvrez notre menu et choisissez vos envies.</p>
+    <a class="scroll-cue" href="#menu">Découvrir le menu <span>⌄</span></a>
+  </div>
+</header>
+<main class="menu-wrap" id="menu">
+  <div class="section-heading"><div class="small">SLIMANE FOOD · À LA CARTE</div><h2>Notre Menu</h2><div class="ornament"><span class="diamond"></span></div></div>
+  <div class="menu-grid" id="menuGrid"></div>
+</main>
+<section class="reviews" id="avis">
+  <div class="reviews-panel">
+    <div class="eyebrow">VOTRE AVIS COMPTE</div>
+    <h2>Votre expérience chez nous</h2>
+    <div class="ornament"><span class="diamond"></span></div>
+    <p>Vous avez apprécié votre visite chez SLIMANE FOOD ? Retrouvez-nous sur Google Maps et partagez votre avis avec nous.</p>
+    <div class="review-actions">
+      <a class="review-btn primary" href="https://maps.app.goo.gl/bWLBRKZvhJF63xLg6" target="_blank" rel="noopener">★ &nbsp; Donner votre avis</a>
+      <a class="review-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Slimane%20Food%2C%20Hay%20El%20Masjid%2C%20Sonter%20Ville%2C%20Kalaat%20M%27Gouna" target="_blank" rel="noopener">⌖ &nbsp; Nous trouver sur Maps</a>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-logo">☰</div>
+  <div class="eyebrow">SLIMANE FOOD</div>
+  <p class="script">Merci pour votre visite</p>
+  <div class="ornament"><span class="diamond"></span></div>
+  <p class="sub">SNACK &amp; FAST FOOD</p>
+</footer>
+<a class="backtop" id="backtop" href="#top" aria-label="Retour en haut">↑</a>
+<script>
+const menu = [
+  ["Pizza","◈",[["Margherita",25],["Thon",30],["Végétarienne",30],["Poulet",30],["Viande hachée",35],["Mixte",40],["4 Saisons",45],["Royale",45],["Moitié-Moitié",30]]],
+  ["Sandwich","▤",[["Thon",15],["Saucisse",20],["Poulet",20],["Viande hachée",20],["Mixte",25],["Shawarma",25]]],
+  ["Panini","▥",[["Poulet",25],["Kefta",25],["Mixte",30],["Fromage",20]]],
+  ["Burger","☰",[["Hamburger",25],["Cheese Burger",30],["Mega Burger",40]]],
+  ["Tacos","⌑",[["Poulet",25],["Viande hachée",30],["Mixte",35],["Nuggets",30],["Saucisse",30],["Shawarma",30]]],
+  ["Big Tacos","◉",[["Poulet",40],["Mixte",45]]],
+  ["Plate","◎",[["Poulet",35],["Nuggets",35],["Saucisse",30],["Viande hachée",35],["Émincé",40],["Mixte",40],["Wings",40],["Shawarma",35]]],
+  ["Bagito","▰",[["Poulet",30],["Viande hachée",30],["Mixte",35]]],
+  ["Pasticho","♨",[["Poulet",30],["Viande hachée",30],["Mixte",35],["Fruits de mer",40]]],
+  ["Calzone","◒",[["Poulet",30],["Viande hachée",30],["Mixte",35],["Shawarma",30]]],
+  ["Burritos","▱",[["Poulet",25],["Viande hachée",30],["Mixte",30],["Thon",25]]],
+  ["Pâtes","♨",[["Normal",20],["Dinde",25],["Viande hachée",30],["Fruits de mer",40]]],
+  ["Jus","♧",[["Orange",15],["Avocat",20]]],
+  ["Spécialité Suleiman Food","✦",[["Khobza Spéciale",35]]],
+  ["Extra","✧",[["Frites",5],["Eau minérale 1,5 L",10],["Eau minérale 500 ml",5]]]
+];
+const nav=document.getElementById('nav'), grid=document.getElementById('menuGrid');
+menu.forEach(([title,icon,items],i)=>{
+  const id='cat-'+i;
+  const link=document.createElement('a');link.href='#'+id;link.textContent=title;nav.appendChild(link);
+  const card=document.createElement('section');card.className='menu-card'+(title==='Spécialité Suleiman Food'?' featured':'');card.id=id;
+  card.innerHTML=`<div class="card-top"><span class="card-icon">${icon}</span><h3 class="card-title">${title}</h3><span class="card-rule"></span></div><ul class="items">${items.map(([name,price])=>`<li><span class="name">${name}</span><span class="price">${price} DH</span></li>`).join('')}</ul>`;
+  grid.appendChild(card);
+});
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.menu-card').forEach(c=>observer.observe(c));
+const back=document.getElementById('backtop');
+window.addEventListener('scroll',()=>back.classList.toggle('show',window.scrollY>500),{passive:true});
+const sections=[...document.querySelectorAll('.menu-card')];
+const navObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('active',a.hash==='#'+e.target.id))}}),{rootMargin:'-25% 0px -65% 0px'});
+sections.forEach(s=>navObserver.observe(s));
+</script>
+</body>
+</html>
